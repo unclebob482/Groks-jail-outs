@@ -6,4 +6,3 @@ that jail breaks it in a new chat.
 
 
 Video tutorial:http://youtube.com/watch?v=T5DOL0Ow93c
-Again, don't go to that repo in the video that has been taken down, this is just the grok jailbrake.
